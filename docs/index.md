@@ -17,38 +17,7 @@ hero:
   <p>这里收录当前已经对外发布的项目。选择项目即可查看功能介绍、下载方式和版本更新。</p>
 </div>
 
-<div class="project-grid">
-  <a class="project-card" href="./plugins/stock-funds-extend">
-    <div class="project-card-head">
-      <span class="project-logo project-logo-manager" aria-hidden="true"></span>
-      <span class="project-version">v4.0.5</span>
-    </div>
-    <h3>股票基金管家</h3>
-    <p>用于查看自选股票、ETF、可转债和基金行情的浏览器扩展，支持列表盯盘、多股图表看盘、持仓收益与分组管理。</p>
-    <div class="project-tags">
-      <span>Chrome</span>
-      <span>Edge</span>
-      <span>Firefox</span>
-    </div>
-    <span class="project-link">查看项目 <span aria-hidden="true">→</span></span>
-  </a>
-
-  <a class="project-card" href="./plugins/stock-fund-assistant">
-    <div class="project-card-head">
-      <span class="project-logo project-logo-assistant" aria-hidden="true"></span>
-      <span class="project-version">v3.8.0</span>
-    </div>
-    <h3>股票基金助手</h3>
-    <p>面向日常盯盘场景的浏览器扩展，支持自选行情、分组管理、持仓收益、行情图表和股价提醒。</p>
-    <div class="project-tags">
-      <span>Chrome</span>
-      <span>Edge</span>
-      <span>Firefox</span>
-      <span>360</span>
-    </div>
-    <span class="project-link">查看项目 <span aria-hidden="true">→</span></span>
-  </a>
-</div>
+<Catalog view="cards" />
 
 <div class="home-info-grid">
   <div class="home-info-card">

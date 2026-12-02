@@ -1,0 +1,21 @@
+[
+  {
+    "slug": "stock-funds-extend",
+    "name": "股票基金管家",
+    "description": "用于查看自选股票、ETF、可转债和基金行情的浏览器扩展，支持列表盯盘、多股图表看盘、持仓收益与分组管理。",
+    "version": "4.0.5",
+    "date": "2026-08-14",
+    "logo": "manager",
+    "tags": ["Chrome", "Edge", "Firefox"]
+  },
+  {
+    "slug": "stock-fund-assistant",
+    "name": "股票基金助手",
+    "description": "面向日常盯盘场景的浏览器扩展，支持自选行情、分组管理、持仓收益、行情图表和股价提醒。",
+    "version": "3.8.0",
+    "date": "2025-08-18",
+    "status": "Manifest V3 开发中",
+    "logo": "assistant",
+    "tags": ["Chrome", "Edge", "Firefox", "360"]
+  }
+]

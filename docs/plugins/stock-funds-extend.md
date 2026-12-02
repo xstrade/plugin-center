@@ -2,8 +2,8 @@
 
 股票基金管家是一款用于查看自选股票、ETF、可转债和基金行情的浏览器扩展，支持列表盯盘、多股图表看盘、持仓收益与分组管理。
 
-- 最新版本：**4.0.5**
-- 更新日期：**2026-08-14**
+<Catalog view="detail" slug="stock-funds-extend" />
+
 - 支持平台：Chrome、Edge、Firefox
 
 ## 下载
@@ -30,6 +30,8 @@
 3. 安装完成后，从浏览器工具栏打开插件。
 
 ## 更新日志 {#changelog}
+
+<Catalog view="history" slug="stock-funds-extend" />
 
 ### v4.0.5 — 2026-08-14
 

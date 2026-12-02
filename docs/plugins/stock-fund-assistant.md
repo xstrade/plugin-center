@@ -1,8 +1,5 @@
-# 股票基金助手 - 盯盘助手
+# 股票基金助手 <Catalog view="detail" slug="stock-fund-assistant" />
 
-股票基金助手是一款面向日常盯盘场景的浏览器扩展，可以在浏览器工具栏的小窗口中查看自选股票、ETF、可转债和基金行情，并管理分组、持仓收益和股价提醒。
-
-- 当前商店版本：**3.8.0**
 - 下一版本：**Manifest V3 升级版（开发中）**
 - Manifest V3 验证环境：Chrome 120+
 
@@ -196,6 +193,8 @@
 各浏览器商店的审核进度不同，因此同一时间可能展示不同版本。Manifest V3 升级版当前按 Chrome 120+ 环境开发和验证，其他商店以上架页面为准。
 
 ## 更新日志 {#changelog}
+
+<Catalog view="history" slug="stock-fund-assistant" />
 
 ### 下一版本 — Manifest V3 升级（开发中）
 

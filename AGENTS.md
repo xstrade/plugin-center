@@ -44,7 +44,9 @@ It is a public-facing site. Keep all content suitable for public release and mai
 
 ## Adding a new product
 
-When a new product is explicitly approved for publication, update the site in this order.
+For release-driven publication, follow the README integration instructions. An opted-in product's release record in `catalog/releases/` supplies its public content. The homepage, list, sidebar and dynamic details read this shared catalog. The original two hand-authored guides use fallback metadata in `catalog/products.json`. Keep their instructions and migration warnings current separately.
+
+For a hand-authored product page, follow these conventions.
 
 ### 1. Create the product page
 

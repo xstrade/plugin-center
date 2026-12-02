@@ -1,5 +1,7 @@
 import { defineConfig } from 'vitepress'
 
+import { readCatalog } from '../../scripts/catalog.mjs'
+
 export default defineConfig({
   lang: 'zh-CN',
   title: 'XSTrade Project Center',
@@ -18,8 +20,7 @@ export default defineConfig({
           text: '项目',
           items: [
             { text: '项目列表', link: '/plugins/' },
-            { text: '股票基金管家', link: '/plugins/stock-funds-extend' },
-            { text: '股票基金助手', link: '/plugins/stock-fund-assistant' }
+            ...readCatalog().map(p => ({ text: p.name, link: '/plugins/' + p.slug }))
           ]
         }
       ]
