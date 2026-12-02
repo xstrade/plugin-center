@@ -17,5 +17,27 @@
     "status": "Manifest V3 开发中",
     "logo": "assistant",
     "tags": ["Chrome", "Edge", "Firefox", "360"]
+  },
+  {
+    "slug": "xiaomi-watch",
+    "name": "自选行情 · 小米手表 S5",
+    "description": "抬腕查看自选股涨跌幅，左右滑动切换分组，点开个股查看分时图和近半年走势。",
+    "version": "0.2.9",
+    "date": "2026-11-30",
+    "tags": [
+      "Xiaomi Watch S5",
+      "Vela"
+    ]
+  },
+  {
+    "slug": "stock-fund-tauri",
+    "name": "盯盘管家",
+    "description": "在 Windows 和 macOS 桌面查看自选行情、分时图和 K 线，通过系统托盘和全局快捷键调出盯盘窗口。",
+    "version": "0.1.0",
+    "date": "2026-11-18",
+    "tags": [
+      "Windows x64",
+      "macOS Apple Silicon"
+    ]
   }
 ]
